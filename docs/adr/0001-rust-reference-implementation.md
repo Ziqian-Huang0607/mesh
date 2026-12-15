@@ -23,4 +23,4 @@ The reference implementation is written in Rust. The spec stays language neutral
 
 ---
 
-This document is licensed under [CC BY 4.0](LICENSE.docs).
+This document is licensed under [CC BY 4.0](../../LICENSE.docs).
